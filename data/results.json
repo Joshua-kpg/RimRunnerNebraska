@@ -4639,6 +4639,21 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "655cfc23-714e-49b2-884f-d4fb0d06fb8b": {
+   "awayMp": "31739383-3b5f-4b3e-844b-8dc9eb543cec",
+   "awayScore": 38,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "ne26-x309",
+   "gameType": "non-conference",
+   "homeMp": "0cda56ba-bf4a-45ca-9ca4-d9e6fbcd15f8",
+   "homeScore": 66,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "65e7fdb4-7915-4e13-8d55-da2beaf43f31": {
    "awayMp": "c49dfa01-5e0d-41ec-a5be-35a04732140b",
    "awayScore": 79,
